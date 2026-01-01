@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="result/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <img src="images/icon-menu.svg" alt="Menu" class="menu-icon">
+        <h1 class="logo">sneakers</h1>
+        <ul class="nav-links">
+          <li><a href="#">Collections</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <button class="cart-btn">
+          <img src="images/icon-cart.svg" alt="Cart">
+          <span class="numberCart"></span>
+        </button>
+        <img src="images/image-avatar.png" alt="User Avatar" class="avatar">
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-overlay">
+    <button class="close-menu">&times;</button>
+    <ul class="menu-links">
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">Men</a></li>
+      <li><a href="#">Women</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <main class="product-page">
+    <div class="gallery">
+      <div class="galleryContain">
+        <button class="prev-image1">&#10094;</button>
+        <img src="images/image-product-1.jpg" alt="Product Image" id="mainImage">
+        <div class="carousel1">
+          <img src="images/image-product-1.jpg" alt="Lightbox Image" class="lightbox-image">
+          <img src="images/image-product-2.jpg" alt="Lightbox Image" class="lightbox-image">
+          <img src="images/image-product-3.jpg" alt="Lightbox Image" class="lightbox-image">
+          <img src="images/image-product-4.jpg" alt="Lightbox Image" class="lightbox-image">
+        </div>
+        <button class="next-image1">&#10095;</button>
+      </div>
+
+      <div class="thumbnails">
+        <img src="images/image-product-1-thumbnail.jpg" data-full="images/image-product-1.jpg" N="0" alt="Thumbnail 1" class="thumbnail active">
+        <img src="images/image-product-2-thumbnail.jpg" data-full="images/image-product-2.jpg" N="1" alt="Thumbnail 2" class="thumbnail">
+        <img src="images/image-product-3-thumbnail.jpg" data-full="images/image-product-3.jpg" N="2" alt="Thumbnail 3" class="thumbnail">
+        <img src="images/image-product-4-thumbnail.jpg" data-full="images/image-product-4.jpg" N="3" alt="Thumbnail 4" class="thumbnail">
+      </div>
+    </div>
+
+    <div class="product-details">
+      <p class="company">SNEAKER COMPANY</p>
+      <h2 class="title">Fall Limited Edition Sneakers</h2>
+      <p class="description">
+        These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.
+      </p>
+      <div class="pricing">
+        <span class="current-price">$125.00</span>
+        <span class="discount">50%</span>
+        <span class="original-price">$250.00</span>
+      </div>
+      <div class="purchase">
+        <div class="quantity-selector">
+          <button id="decrease">-</button>
+          <span id="quantity">0</span>
+          <button id="increase">+</button>
+        </div>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="cart-popup hidden">
+    <h2>Cart</h2>
+    <div class="cart-content">
+      <p class="empty-cart">Your cart is empty.</p>
+      <div class="cart-item hidden">
+        <img src="images/image-product-1-thumbnail.jpg" alt="Cart product image" class="cart-item-image">
+        <div class="item-details">
+          <p>Fall Limited Edition Sneakers</p>
+          <p><span class="item-price">$125.00</span> x <span class="item-quantity">0</span> <strong>$<span class="item-total">0</span></strong></p>
+        </div>
+        <button class="remove-item"><img src="images/icon-delete.svg" alt="Remove item"></button>
+      </div>
+      <button class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <div class="lightbox hidden">
+    <div class="lightbox-content">
+      <button class="close-lightbox">&times;</button>
+      <button class="prev-image">&#10094;</button>
+      <div class="carousel">
+        <img src="images/image-product-1.jpg" alt="Lightbox Image" class="lightbox-image">
+        <img src="images/image-product-2.jpg" alt="Lightbox Image" class="lightbox-image">
+        <img src="images/image-product-3.jpg" alt="Lightbox Image" class="lightbox-image">
+        <img src="images/image-product-4.jpg" alt="Lightbox Image" class="lightbox-image">
+      </div>
+      <button class="next-image">&#10095;</button>
+      <div class="lightbox-thumbnails">
+        <img src="images/image-product-1-thumbnail.jpg" B="0" data-full="images/image-product-1.jpg" alt="Thumbnail 1" class="thumbnail active">
+        <img src="images/image-product-2-thumbnail.jpg" B="1" data-full="images/image-product-2.jpg" alt="Thumbnail 2" class="thumbnail">
+        <img src="images/image-product-3-thumbnail.jpg" B="2" data-full="images/image-product-3.jpg" alt="Thumbnail 3" class="thumbnail">
+        <img src="images/image-product-4-thumbnail.jpg" B="3" data-full="images/image-product-4.jpg" alt="Thumbnail 4" class="thumbnail">
+      </div>
+    </div>
+  </div>
+
+  <script src="result/script.js"></script>
+</body>
+</html>
